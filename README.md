@@ -32,8 +32,15 @@ face_recognition/
 pip install -r requirements.txt
 ```
 
+Windows va Python 3.12 da dlib o'rnatilmasa, repodagi tayyor faylni ishlating:
+```bash
+pip install dlib-19.24.99-cp312-cp312-win_amd64.whl
+```
+
 ### 2. dlib modellarini yuklab olish (MUHIM!)
-Bu ikkita faylni `models/` papkasiga qo'ying:
+Eng osoni, `python model-yuklash.py` buyrug'i ikkala modelni `models/` papkasiga o'zi yuklaydi.
+
+Qo'lda yuklash uchun bu ikkita faylni `models/` papkasiga qo'ying:
 
 **shape_predictor_68_face_landmarks.dat**
 Yuklab olish: http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2
@@ -47,7 +54,10 @@ bzip2 -dk shape_predictor_68_face_landmarks.dat.bz2
 bzip2 -dk dlib_face_recognition_resnet_model_v1.dat.bz2
 ```
 
-### 3. Ishga tushirish
+### 3. Administrator paroli
+`.env example` faylidan nusxa olib, nomini `.env` qiling va ichiga o'z login va parolingizni yozing.
+
+### 4. Ishga tushirish
 ```bash
 python main.py
 ```
